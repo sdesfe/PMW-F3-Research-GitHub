@@ -1,0 +1,33 @@
+
+/mnt/data/f3_verify_next/cbk01_hook_v2.elf:	file format elf32-bigarm
+
+Disassembly of section .text.entry:
+
+0201c170 <entry_hook>:
+ 201c170: f080 b8d3    	b.w	0x209c31a <rgb01_wrapper> @ imm = #0x801a6
+
+Disassembly of section .text.hook:
+
+0209c31a <rgb01_wrapper>:
+ 209c31a: b570         	push	{r4, r5, r6, lr}
+ 209c31c: 4604         	mov	r4, r0
+ 209c31e: 460d         	mov	r5, r1
+ 209c320: f000 f80b    	bl	0x209c33a <original_thunk> @ imm = #0x16
+ 209c324: 4606         	mov	r6, r0
+ 209c326: 22ff         	movs	r2, #0xff
+ 209c328: 3222         	adds	r2, #0x22
+ 209c32a: 4295         	cmp	r5, r2
+ 209c32c: d103         	bne	0x209c336 <finish>      @ imm = #0x6
+ 209c32e: 2c00         	cmp	r4, #0x0
+ 209c330: d001         	beq	0x209c336 <finish>      @ imm = #0x2
+ 209c332: 2201         	movs	r2, #0x1
+ 209c334: 6022         	str	r2, [r4]
+
+0209c336 <finish>:
+ 209c336: 4630         	mov	r0, r6
+ 209c338: bd70         	pop	{r4, r5, r6, pc}
+
+0209c33a <original_thunk>:
+ 209c33a: b5ff         	push	{r0, r1, r2, r3, r4, r5, r6, r7, lr}
+ 209c33c: 001e         	movs	r6, r3
+ 209c33e: f77f bf19    	b.w	0x201c174 <entry_hook+0x4> @ imm = #-0x801ce

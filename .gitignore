@@ -1,0 +1,16 @@
+# Sony/vendor proprietary firmware & manuals
+*.f.bin
+*.f.bin.NOFLASH
+*unpacked.bin
+*patched_unpacked.bin
+*.pdf
+*.exe
+*.dll
+*.inf
+# Generated binary experiments (avoid accidentally shipping a flash candidate)
+*.elf
+*.o
+*.bin
+*.zip
+__pycache__/
+.DS_Store

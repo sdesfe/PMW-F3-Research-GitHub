@@ -1,0 +1,36 @@
+{
+  "menu_value_4_label_branch": "0x1f6b85c",
+  "menu_value_4_label_text": "3G YPbPr422 & Video",
+  "hardware_classification_value_4_branch": "0x200ad40",
+  "hardware_classification_value_4_return": 3,
+  "four_gate_code_sites": {
+    "startup": [
+      "0x1fee47e",
+      "0x1fee480",
+      "0x1fee482"
+    ],
+    "stored": [
+      "0x1fd9526",
+      "0x1fd9528",
+      "0x1fd952a"
+    ],
+    "option_event": [
+      "0x1ff8700",
+      "0x1ff8702",
+      "0x1ff8704"
+    ],
+    "runtime": [
+      "0x2005d4a",
+      "0x2005d4e",
+      "0x2005d50"
+    ]
+  },
+  "modified_code_bytes": 12,
+  "verified": "static image only",
+  "not_verified": [
+    "menu grey state",
+    "TX-139 electrical output",
+    "bootloader acceptance",
+    "safe no-boot recovery"
+  ]
+}

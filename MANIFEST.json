@@ -1,0 +1,211 @@
+{
+  "generated": "2026-11-21",
+  "source": "available local analysis files",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/research-finding.md",
+      "bytes": 394,
+      "sha256": "767e00adfd9c50b8ab5a3dec43da8dedfee18e9383f028a5255d7b1f39312162"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 253,
+      "sha256": "6d0a395ae01f765bb116e2c7e007ca34c8bebf8b69c059b5d13553dcd67c1667"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2298,
+      "sha256": "d7caf2bb13c49ef25af371c5aa51e403f2d4c69b0bcbb34fca6b4773581e7f1a"
+    },
+    {
+      "path": "_config.yml",
+      "bytes": 139,
+      "sha256": "8fc2878f193f000145b274489282011d2a403be791842c298d24edab327b89a1"
+    },
+    {
+      "path": "disassembly/derived/cbk01_hook_v2.disasm.txt",
+      "bytes": 1142,
+      "sha256": "521c5aa4e6afd3b105d18251b0d69ae8687abc3e0e834ffa3def599670bcf85b"
+    },
+    {
+      "path": "disassembly/derived/scan_results.txt",
+      "bytes": 17938,
+      "sha256": "2bec10f23e4d2e491da3cc088f7092f05b9676392cde4a6d1429edf52bfeaaae"
+    },
+    {
+      "path": "disassembly/derived/shared_getter_disassembly.txt",
+      "bytes": 9468,
+      "sha256": "c342fb61afad3db47aac8e9773aa537908388d40b7b8a3c92b39ac1f7ef4b2b3"
+    },
+    {
+      "path": "docs/findings/address-atlas.md",
+      "bytes": 1432,
+      "sha256": "96c78e2c9cb7b3b7f54d0db417cc1a8dc1ddae239ba87dc6cd406c37683e9a66"
+    },
+    {
+      "path": "docs/findings/evidence-ledger.md",
+      "bytes": 1276,
+      "sha256": "a00d94f4be9d379f2aa9791eea16dd03eb2328749f3e73ab26dbcfd80cc92331"
+    },
+    {
+      "path": "docs/findings/file-inventory.md",
+      "bytes": 720,
+      "sha256": "cecc0ddfddc2262b5e5bd66687b197d33441eeaeed73bb32820e42355b4bcf2b"
+    },
+    {
+      "path": "docs/findings/open-questions.md",
+      "bytes": 793,
+      "sha256": "f3cd88fa0e837d474a89cafc3634cbf6ecefae0df836bf2b9debbe943db095ff"
+    },
+    {
+      "path": "docs/findings/provenance.md",
+      "bytes": 747,
+      "sha256": "c64fa217fb3c2d6d2730c96dac94192cef167a204af9743c17866af22158b390"
+    },
+    {
+      "path": "docs/findings/static_results.json",
+      "bytes": 760,
+      "sha256": "22efc0eb9b0423ed30fb52a8e5626a2c1559faf61035ee1c65a839f9123c9a9f"
+    },
+    {
+      "path": "docs/index.md",
+      "bytes": 1052,
+      "sha256": "3ce50a47bdb55e60ce2d287f9240ab647e1259a42e3114d9eefbbc88045c1300"
+    },
+    {
+      "path": "docs/tracks/A-firmware.md",
+      "bytes": 800,
+      "sha256": "a3599df427ec2a57d3e18ff44594be4721af992d6da1dd41cfddb34e9c7490a4"
+    },
+    {
+      "path": "docs/tracks/B-3g-sdi.md",
+      "bytes": 891,
+      "sha256": "66dd4b9d5ded39859a801814395d4675539de1813b6e9cf94c34c0b7f432224c"
+    },
+    {
+      "path": "docs/tracks/C-experiments.md",
+      "bytes": 949,
+      "sha256": "c8e7a3406944bf30a4cc2abdec4bcba192a6a108c7dd74fd1061cdd3b29c4d08"
+    },
+    {
+      "path": "docs/tracks/coordinator.md",
+      "bytes": 874,
+      "sha256": "60147b8f26b00dc04d9412a23b10b80d5fb2e7fa00b4266de56211ecd4de1b1a"
+    },
+    {
+      "path": "experiments/global-option/audit_cbk01_hook_v2.py",
+      "bytes": 4109,
+      "sha256": "57d8057ce16f542ef48e8f0a2da2bb18bbac5758248ad40b9f8126e08f05e20a"
+    },
+    {
+      "path": "experiments/global-option/cbk01_global_hook_prototype.ld",
+      "bytes": 149,
+      "sha256": "4c67721318cf280305063335a5022fc0af379ae20cc92a1e4537ce815d15fec5"
+    },
+    {
+      "path": "experiments/global-option/cbk01_global_hook_prototype.s",
+      "bytes": 606,
+      "sha256": "3bf516b34f36b6f3529dcd11f4ee937c2fe3e8fb0ecf90116f270cbe3a71ddda"
+    },
+    {
+      "path": "experiments/global-option/cbk01_hook_v2.ld",
+      "bytes": 149,
+      "sha256": "b6af6d8f9cb89c581e36143914ee5908e8d770d6fce3c919a68614923d7f452b"
+    },
+    {
+      "path": "experiments/global-option/cbk01_hook_v2.s",
+      "bytes": 1227,
+      "sha256": "260be76bcc0ab88f6f738c93fecb9c3ded192435e8169f7f12500e8708abfd53"
+    },
+    {
+      "path": "experiments/global-option/order_be.s",
+      "bytes": 101,
+      "sha256": "f2b208f2da944d57756875b7e4c9d40b72df79050f4991e4411224e5e4ee1080"
+    },
+    {
+      "path": "experiments/global-option/order_le.s",
+      "bytes": 101,
+      "sha256": "a9bcc8b9a4a873c7c11e74e0cfc58bdf6ccfa2bda35d4bcd2326624b93dad4a3"
+    },
+    {
+      "path": "experiments/mode4/prototype_3g_shim.py",
+      "bytes": 4342,
+      "sha256": "9f8b00dd05f32f64bb1991b016fba70bf691a5d9c75823468e3fb6a11ae85816"
+    },
+    {
+      "path": "tools/diagnostics/README.md",
+      "bytes": 4293,
+      "sha256": "a629ed61e67f2f598f1e103104bcef7266a73ce536039af0172f9a21b4657e66"
+    },
+    {
+      "path": "tools/diagnostics/decode_luna_capture.py",
+      "bytes": 6646,
+      "sha256": "8e8bd817b9b46029b9951c09790613e35ba3cf41e1a8d571c24d6c1687312835"
+    },
+    {
+      "path": "tools/firmware/audit_global_cbk_rgb01.py",
+      "bytes": 2733,
+      "sha256": "763507cce5118149114a73d727d502a714c731da82f492046a2e0f4f93daa1df"
+    },
+    {
+      "path": "tools/firmware/audit_mode4_gates.py",
+      "bytes": 2611,
+      "sha256": "f21d0dff7c83aba96aaeeffc6809823db442bd3bc6b212df98b8304ed6681a39"
+    },
+    {
+      "path": "tools/firmware/disasm_armbe.py",
+      "bytes": 878,
+      "sha256": "f98fe9a4021a42d5485d7e874deeade1c22d7e0c30e6bd09c3c36ddb7b907298"
+    },
+    {
+      "path": "tools/firmware/disasm_region.py",
+      "bytes": 897,
+      "sha256": "27dcc47b6cd04690873ac4cc016909f257fd3045dd9252c027a8ee12ff10bf78"
+    },
+    {
+      "path": "tools/firmware/scan.py",
+      "bytes": 1966,
+      "sha256": "d8a0c44dafff6a4dd6b023187e141da7ffe9668ff16b4134fe63601b9c14f3e8"
+    },
+    {
+      "path": "tools/firmware/trace_execute_xrefs.py",
+      "bytes": 1244,
+      "sha256": "0de07009fea80a71e78dd5c4e1c698d302e19b16b83fe0b6f14c202c5d77e55a"
+    },
+    {
+      "path": "tools/firmware/trace_luna_mode4.py",
+      "bytes": 2976,
+      "sha256": "3b64755569de0557a6aec5d700fc4d6117cc42ae164ed0bc19ebd28b5f437e12"
+    },
+    {
+      "path": "tools/firmware/trace_menu_key_bridge.py",
+      "bytes": 2563,
+      "sha256": "3190a191bbfb9e553e10b7d9ad37fd3b74e434fa806ca5e7c9272c940e928d91"
+    },
+    {
+      "path": "tools/firmware/trace_menu_release_field.py",
+      "bytes": 856,
+      "sha256": "cff2b8010c5a16160bdd8477b522d072daba650eb781525f4c75390b2e438ac5"
+    },
+    {
+      "path": "tools/firmware/trace_normal_3g_menu.py",
+      "bytes": 2356,
+      "sha256": "b2d1cb3720896b1ad2b5b76998cce41bb661ffb4afcdbe20c20476dd33a5e572"
+    },
+    {
+      "path": "tools/firmware/trace_sun_luna_calls.py",
+      "bytes": 969,
+      "sha256": "0129dc0b4c0ec9d3e9e1f1570023755187a55689d7ef326c5d7bf44b07f305ed"
+    },
+    {
+      "path": "tools/firmware/verify_cbk01_prototype.py",
+      "bytes": 1784,
+      "sha256": "d4fdb8b19fe08de98b6baecaaec28e5a7d9c109c0632f532f0f6f2e7e62b6280"
+    },
+    {
+      "path": "tools/firmware/verify_option_gate.py",
+      "bytes": 2651,
+      "sha256": "9253a35e7d6d7b44106f664e72a776a62204f25ed04df7d43c833e23e73b7df3"
+    }
+  ]
+}

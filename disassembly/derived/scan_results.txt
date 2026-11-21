@@ -1,0 +1,367 @@
+Version 2181 Package bytes 15524780
+Inner 34591052 SHA256 4dacd15783c49df4d592cdffacce65733df4b1b5fb1058b98a90e7649b79fe59
+Patched 34591052 SHA256 16c3520620eef6c16f8e4a042a382e8bce63eaca11ee67b3af4b28929ab340a8
+Code changes 12 ['0x1fd9527', '0x1fd9528', '0x1fd952b', '0x1fee47f', '0x1fee480', '0x1fee483', '0x1ff8701', '0x1ff8702', '0x1ff8705', '0x2005d4b', '0x2005d4e', '0x2005d51']
+01e90038:  [E] SC2P_TRANSPORT_DetectOptionCb AntiStandard sts = %d
+01e92530:  [E] Option 1 err
+01e92544:  [E] Option 2 err
+01e92558:  [E] Option Dest ID err
+01e9a554:        2 : 1.5G RGB444 Video
+01e9a574:        3 : 1.5G RGB444 S-Log
+01e9a594:        4 : 3G YPbPr422 Video
+01e9a5b4:        5 : 3G RGB444 Video
+01e9a5d0:        6 : 3G RGB444 S-Log
+01e9a5ec:        7 : 1.5G YPbPr422 S-Log
+01e9a60c:        8 : 3G YPbPr422 S-Log
+01e9a9cf: pRGB444 Option is not enable.
+01e9e134:  [E] sNotifySysLogFlush_Shutdown() error : type=%d result=%d
+01e9f84c:  [E] EXTCTRL - SYSLOG_Flush() Err:%d -> Retry
+01e9f880:  [E] EXTCTRL - SYSLOG_Flush() Retry Err:%d
+01ea0e20:  [E] EXTCTRL_NotifySysLogFlushEnd() error : result=%d
+01ea10c8:  [E] SYSLOG_Flash() error : result=%d
+01ea4968: Option Device Revision test
+01ea4abc: Option Version test
+01eb6ff4: 3GMSekq
+01ec0454: ===== Compile Option =====
+01ecf75c:  [E] [%s:%d]CAMCTRL_GetLutData() lutData = NULL
+01ecf792: &w [E] [%s:%d] error : lutData.apiResult = %d
+01ecfb50:  [E] [%s:%d]Lut ID Error id = %d
+01ed4448: ===VIDEOCTRL_SetDualLinkMute Test===
+01ed4630: VIDEOCTRL_SetDualLinkMute : %d
+01ed4650: ===VIDEOCTRL_SetDualLinkOutput Test===
+01ed467f: (VIDEOCTRL_SetDualLinkOutput : %d
+01ed46a4: ===VIDEOCTRL_SetDualLinkSetting Test===
+01ed46d4: VIDEOCTRL_SetDualLinkSetting : %d
+01ed51e0: 17: testSetDualLinkOutput  <teminalA> <terminalB> 
+01ed5214: 18: testSetDualLinkMute   <teminalA> <terminalB> 
+01eeb505: E~!syslogflash result = OK
+01eeb524: syslogflash result = NG
+01eeb540: Parameter Error. syslogflash
+01eeb563: gsyslogwr result = 
+01eeb580: Parameter Error. syslogwr <type> <gpid> <log code> <num> <cnt>
+01eeb5c0: syslogreset result = OK
+01eeb628: syslogreset result = NG
+01eeb644: Parameter Error. syslogreset
+01eeb664: syslogstop result = OK
+01eeb67c: syslogstop result = NG
+01eeb694: Parameter Error. syslogstop
+01efd208: DISPLAY_COMM_GetOptionDeviceRevision
+01efd5fc: DISPLAY_COMM_GetOptionVersion
+01f00af0: DISPLAY_VIDB_RequestResendDualLinkSetting
+01f00b1c: DISPLAY_VIDB_SetDualLinkSyncRec
+01f03b7c: DISPLAY_VIMO_GUI_RegListBoxMenuOption
+01f0618c: DISPLAY_VIMO_GUI_UpdListBoxMenuOption
+01f0a848: DISPLAY_VIMO_GUI_RegListBoxMenuOption_sc
+01f0ad4c: DISPLAY_VIMO_GUI_RegListBoxMenuOptionChoice
+01f0af2c: DISPLAY_VIMO_GUI_RegListBoxMenuOptionLowerCenter
+01f0af60: DISPLAY_VIMO_GUI_RegListBoxMenuOptionLowerLeft
+01f0e9d0: MEDIA_SY_SetWiFiConfig
+01f0e9e8: MEDIA_SY_GetWiFiStatus
+01f0ea00: MEDIA_SY_ScanWiFiAccessPoint
+01f132ff: aMEDIA_DK_SetDualLinkClipTitleControl
+01f17224: SYSCON_NotifySetDualLinkOutputSettingFinish
+01f17250: SYSCON_NotifySetDualLinkOutputTerminalFinish
+01f19910: SYSCON_NotifyDetectWiFi
+01f19930: SYSCON_NotifyWiFiScanComplete
+01f20fa4: IMGPRO_LUNA_SetDualLinkOutputSetting
+01f20fcc: IMGPRO_LUNA_SetDualLinkOutputTerminal
+01f21448: IMGPRO_LUNA_SetDualLinkMute
+01f22a20: IMGPRO_PAINT_SetLUTData
+01f22a3c: IMGPRO_PAINT_GetLUTData
+01f239d0: IMGPRO_LUNA_SetDualLinkClipTitleString
+01f2c1b7: g [E] SYSLOG_Initialize() : NG : %d
+01f2e6b3:  2 WiFiAd
+01f2e6bd:  3 Wifi
+01f2ec28:    %03d : PMCTRL_GetWiFiStatus() test
+01f2ec84:    %03d : PMCTRL_SetWiFiPolling() test <control> <interval>
+01f2ecc4:    %03d : PMCTRL_GetWiFiApInfoList() test 
+01f2f088:    %03d : Set wifiKeyConfig Param <wpaPskKey> 
+01f2f0b8:    %03d : Set wifiKeyConfig Param from Wi-Fi AP List <ListNo> 
+01f2f4c0: ### PMCTRL_NotifyDetectWiFi() test : p_Status=%d
+01f2f795: ee\### PMCTRL_SetWiFiConfig() test result=%d:
+01f2f7c8: ### PMCTRL_GetWiFiStatus() test result=%d:
+01f2f7f4: wifiStatus.connectStatus               : %d
+01f2f824: wifiStatus.signalStrength              : %d
+01f2f854: wifiStatus.wirelessMode                : %d
+01f2f884: wifiStatus.wifiConfig.channel          : %d
+01f2f8b4: wifiStatus.wifiConfig.essid            : %s
+01f2f8e4: wifiStatus.wifiConfig.networkType      : %d
+01f2f914: wifiStatus.wifiConfig.auth             : %d
+01f2f944: wifiStatus.wifiConfig.encryption       : %d
+01f2fa48: ### PMCTRL_SetWiFiPolling(%d, %d) test result=%d:
+01f2fafc:  wifiConfig.networkType (INFRA=0,ADHOC=1)
+01f2fb28:  wifiConfig.auth (OPEN=0,SHARED=1,WPA=2,WPA2=3,UNKNOWN=4)
+01f2fc2c: [%02d] wifiConfig.channel      : %d
+01f2fc54: [%02d] wifiConfig.essid        : %s
+01f2fc7c: [%02d] wifiConfig.networkType  : %d
+01f2fca4: [%02d] wifiConfig.auth         : %d
+01f2fccc: [%02d] wifiConfig.encryption   : %d
+01f2feb4: T_PMCTRL_WIFICONFIG_SIZE               : %d
+01f2fee4: T_PMCTRL_WIFIKEYCONFIG_SIZE            : %d
+01f2ff14: T_PMCTRL_WIFISTATUS_SIZE               : %d
+01f2ff44: T_PMCTRL_WIFIAPINFO_SIZE               : %d
+01f2ffa8: T_PMCTRL_WIFIAPINFOLIST_SIZE           : %d
+01f30234: wifiConfig.channel                     : %d
+01f30264: wifiConfig.essid                       : %s
+01f30294: wifiConfig.networkType                 : %d
+01f302c4: wifiConfig.auth                        : %d
+01f302f4: wifiConfig.encryption                  : %d
+01f30324: wifiKeyConfig.keySelect                : %d
+01f30354: wifiKeyConfig.wepKeyIndex              : %d
+01f30384: wifiKeyConfig.wepKey                   : %s
+01f303b4: wifiKeyConfig.wpaPskKey                : %s
+01f30578: ### Set wifiConfig Param test
+01f30598: ### Set wifiKeyConfig Param test
+01f305c4: wifiApInfoList.apInfoNum=%d <= arg1=%d
+01f305ec: ### Set wifiKeyConfig Param from Wi-Fi AP List test
+01f4fa6c:  [E] VACTRL_GetDualLinkOutput() error : result=%d
+01f560fc: MLUT:%s
+01f5c868:  [E] PMCTRL_SetWiFiPolling Error:%d
+01f6b818:   Dual-Link & Gamma Select  : Off
+01f6b86c:   Dual-Link & Gamma Select  : 1.5G YPbPr422 & Video
+01f6b8a0:   Dual-Link & Gamma Select  : 1.5G YPbPr422 & S-Log
+01f6b8d4:   Dual-Link & Gamma Select  : 1.5G RGB444 & Video
+01f6b908:   Dual-Link & Gamma Select  : 1.5G RGB444 & S-Log
+01f6b93c:   Dual-Link & Gamma Select  : 3G YPbPr422 & Video
+01f6b9e8:   Dual-Link & Gamma Select  : 3G YPbPr422 & S-Log
+01f6ba1c:   Dual-Link & Gamma Select  : 3G RGB444 & Video
+01f6ba4c:   Dual-Link & Gamma Select  : 3G RGB444 & S-Log
+01f6ba7c:   Dual-Link & Gamma Select  : --
+01f6bac8:   Dual-Link Video Format    : Off
+01f6bc68:   Dual-Link Video Format    : %s/%s
+01f6bcb8:   S-Log LUT Select          : Off
+01f6bd47: 0  S-Log LUT Select          : P1: 709(800%)
+01f6bd74:   S-Log LUT Select          : P2: HG8009G40
+01f6bda0:   S-Log LUT Select          : P3: HG8009G33
+01f6bdcc:   S-Log LUT Select          : P4: 709(180%)
+01f6bdf8:   S-Log LUT Select          : U1: %s
+01f6be20:   S-Log LUT Select          : U2: %s
+01f6bf18:   S-Log LUT Select          : U3: %s
+01f6bf40:   S-Log LUT Select          : U4: %s
+01f6bf68:   S-Log LUT Select          : U5: %s
+01f6bf90:   S-Log LUT Select          : --
+01f6c340: S-Log LUT
+01f7382c:  [E] PMCTRL_SetWiFiPolling Error:%d
+01f7ce9f: l [E] DBLIB_Write[DB_TYPE_WIFI_SSID] Error:%d
+01f7d2b0:  [E] DBLIB_Flash[DB_TYPE_WIFI_SSID] Error:%d
+01f7d32c:  [E] DBLIB_Write[DB_TYPE_WIFI_KEY] Error:%d
+01f7d35c:  [E] DBLIB_Flash[DB_TYPE_WIFI_KEY] Error:%d
+01f7ecc0:  [E] MENU:MENUITEM_ID_LV2_REMOVE_OPTION ITEM ERROR [%d] 
+01f81617: > [E] PMCTRL_GetWiFiStatus Error:%d 
+01f82e64:   Dual-Link 
+01f83918: ===VACTRL_testGetDualLinkOutput===
+01f8393c: VACTRL_GetDualLinkOutput : %d
+01f83989: bBd===VACTRL_testSetDualLinkSetting===
+01f839d0:  2: 1.5Gx2 RGB444 Video
+01f839e8:  3: 1.5Gx2 RGB444 S-Log
+01f83a00:  4: 3Gx1 YPbPr422
+01f83a14:  5: 3Gx1 RGB444 Video
+01f83a2c:  6: 3Gx1 RGB444 S-Log
+01f83bd0: VACTRL_SetDualLinkSetting : %d
+01f84034:  7: VACTRL_testSetDualLinkSetting  <mode> 
+01fdbe0c:  [E] Dual-Link Output Para Error : %d 
+01fe0bdc:  [E] DB_DelayFlushSetting(DB_TYPE_LUT_SETTING) error result=%d
+01fe199d: bR, [E] [%s:%d]strData or lutDataParts = NULL
+01fe1ed0: LUT: 3 1024
+01fe2850: #?UserLut_Name:
+01fe2ea0:  [E] [%s:%d]lutDataParts = NULL
+01fe2f0c:  [E] [%s:%d]Hedader Line is not [LUT: 3 1024] : %s
+01fe2f4c:  [E] [%s:%d]R,G,B Lut Data is different.
+01fe31b8:  [E] [%s:%d]Lut Data Over
+01fe31d8:  [E] [%s:%d][LUT 3 1024] is none. 
+01fe31fc:  [E] [%s:%d]lutLineData[0]=0x%02x
+01fe3220:  [E] [%s:%d]lutLineData=%s
+01fe3273: ] [E] [%s:%d]lutDataNum = %d
+01fe39e4:  [E] [%s:%d]Lut data error : data = %s
+01fe90e0:  [E] %s(%d) LUT ID INVALID %d
+01fe9b7f: c [E] %s(%d) CAMCTRL_SetLutData err %d
+01fec308:  [E] PMCTRL_SetWiFiConfig Error:%d
+01ff41eb: t [E] SYSLOG_GetEdumpLog() Failed. ret=%d
+01ff4218: SYSLOG_GetEdumpLog() Failed. ret=%d
+01ff451c: %c%cSYSLOG%c%c%c%c
+01ff45fc:  [E] Fail to Get SYSLOG Size.
+01ff46d4:  [E] Fail to Write SYSLOG.
+01ff46f0:  [E] Fail to End SYSLOG Requisition.
+01ff5750:  [E] Option ID NG : %08x
+01ff67cd: Uj, [E] DBLIB_Write(DB_TYPE_WIFI_KEY) error : %d
+01ff6804:  [E] DBLIB_Flush(DB_TYPE_WIFI_KEY) error : %d
+01ff6834:  [E] DBLIB_Write(DB_TYPE_WIFI_INPUT_SEL) error : %d
+01ff686c:  [E] DBLIB_Flush(DB_TYPE_WIFI_INPUT_SEL) error : %d
+01ff68a4:  [E] DBLIB_Write(DB_TYPE_WIFI_ENCRYPTION) error : %d
+01ff68dc:  [E] DBLIB_Flush(DB_TYPE_WIFI_ENCRYPTION) error : %d
+01ff6cf5: V3$ [E] SYSSTATE_ChangeWifiAuthentication error : %d
+01ff753f: | [E] %s() %d getCaOption Err : %d
+01ff80b8:  [E] PMCTRL_GetWiFiApInfoList Error:%d
+01ff80ef: h [E] SYSSTATE_ChkNetworkScan TRUE status.wifiAdapter=%d 
+01ff812c:  [E] DBLIB_Write(DB_TYPE_WIFI_NET_TYPE) error : %d
+01ff8164:  [E] DBLIB_Write(DB_TYPE_WIFI_AUTHENTICATION) error : %d
+01ff81a2: Mw [E] DBLIB_Flush(DB_TYPE_WIFI_AUTHENTICATION) error : %d
+01ff8481: Uj, [E] DBLIB_Write(optionPasswdType) error : %d, Line : %d
+01ff84c0:  [E] DBLIB_Flush(optionPasswdType) error : %d, Line : %d
+01ff84fc:  [E] DBLIB_Write(optionType) error : %d, Line : %d
+01ff8530:  [E] DBLIB_Flush(optionType) error : %d, Line : %d
+01ff8d3b: @ [E] DB_DelayFlushSetting(DB_TYPE_LUT_SETTING) error result=%d
+020058d7: $ [E] %d : VIDEOCTRL_SetDualLinkSyncRec()  Error %d 
+020086d0:  [E] VACTRL_SetDualLinkSetting(): retCode = %d line:%d
+02008708:  [E] Dual-Link Output Para Error : %d 
+0200ab40:  [E] %d : VIDEOCTRL_SetDualLinkMute()  Error %d 
+0200ad64:  [E] %d : %s() VIDEOCTRL_SetDualLinkSetting() Error %d 
+0200ade8:  [E] %d : %s() VIDEOCTRL_SetDualLinkOutput() Error %d 
+0200ae33: L [E] %d : Dual-Link Output Para Error : %d 
+0200b26d: Wrl [E] %d : getDualLinkFormatTableIndexToDB(): result=%d
+0200b7d8:  [E] %d : setDualLinkLimitation()  Error %d 
+0200c0ac:  [E] %d : setDualLinkSetting()  Error %d 
+0200c4fc:  [E] %d : setDualLinkMute()  Error %d 
+0200c8c4:  [E] %d : setVideoMuteDualLink()  Error %d 
+020110d0:   DualLink Select  : %d
+02012758:   SlogCamset       : %d
+02012774:   User Lut Name %d  : %s
+02012f14: <<<Wi-Fi INFO>>>
+02012f28:   Wi-Fi Adapter    : %d
+0201431c: p1 : Option(off:0 on:1)
+020143b0:      syslog
+020143c0: get syslog error (%d)
+020236dc: 2KI*3G
+0206cd98: syslog result = 
+0206cdb4: Parameter Error. syslog <start> <line>
+0206cddc: syslogclr result = NG
+0206ce14: syslogclr result = OK
+0206ce2c: Parameter Error. syslogclr
+0206d7fb: b [E] SYSLOG_Initialize() : mailbox create error = %d
+0206d838:  [E] SYSLOG_Initialize() : semaphore create error = %d
+0206d87c:  [E] SYSLOG_Initialize() : task create error = %d
+0206d8b7: d [E] SYSLOG_Write() : wai_sem() error = %d
+0206d8e4:  [E] SYSLOG_Write() : sid_sem() error = %d
+0206e7c3: 0 [E] SYSLOG_GetLogStart() Not Executed!
+0206eb8b: b [E] SYSLOG Flash error. result=%d
+0206ebb0:  [E] SYSLOG Flash Retry
+020a1058: CAMCTRL_GetLutData
+020a106b: CAMCTRL_SetLutData
+020a1728: VIDEOCTRL_SetDualLinkSetting
+020a1745: VIDEOCTRL_SetDualLinkOutput
+020a1761: VIDEOCTRL_SetDualLinkMute
+020a1871: VIDEOCTRL_SetDualLinkSyncRec
+020a2068:  [E] %s() [invalid Argument!!] mode.modeOption.liveAndPlayEnable : %d  LINE : %d
+020a20bc:  [E] %s() [invalid Argument!!] mode.modeOption.returnVideoEnable : %d  LINE : %d
+020a2110:  [E] %s() [invalid Argument!!] mode.modeOption.digitalExtenderEnable : %d  LINE : %d
+020a227c:  [E] VIDEOCTRL_CompleteSetDualLinkSetting() result error result: %d
+020a22c4:  [E] VIDEOCTRL_CompleteSetDualLinkSetting() sequence ID error : %d
+020a2308:  [E] VIDEOCTRL_CompleteSetDualLinkOutput() result error result: %d
+020a234c:  [E] VIDEOCTRL_CompleteSetDualLinkOutput() sequence ID error : %d
+020a2c24: 16: testSetDualLinkSetting  <modeA> <modeB> <imageSize> <frameRate> <gamma> <clor> 
+020a2c7c:        mode     : L, R, Mix, Diff, SxS(LR), SxS(LL), SxS(RR), Anaglyph, 3G(LR), 3G(LL), 3G(RR) 
+020a5884: menuType = %d(LEVELn = n(0-2); Option = 3; Status = 4; Popup = 5; Direct = 6; Clip = 7)
+020a6b16: PMCTRL_SetWiFiConfig
+020a6b2b: PMCTRL_SetWiFiPolling
+020a6b41: PMCTRL_GetWiFiStatus
+020a6b56: PMCTRL_NotifyWiFiScanComplete
+020a6b74: PMCTRL_GetWiFiApInfoList
+020a6b8d: PMCTRL_NotifyDetectWiFi
+020a6dc0:    %03d : PMCTRL_NotifyDetectWiFi() test <status 0:Attached 1:Detached 2:Unsupported 3:OvarCurrent 4:Demo>
+020a6e2c:    %03d : PMCTRL_SetWiFiConfig() <pWifiAdoptorEnableflag>test <result>
+020a6fc8:    %03d : Set wifiConfig Param <channel> <essid> <networkType> <auth> <encryption> 
+020a7020:    %03d : Set wifiKeyConfig Param <keySelect> <wepKeyIndex> <wepKey> 
+020a7068: ### PMCTRL_Init() test : result=%d: callback=x%08x wifiStatusID=0x%08x, wifiAdapterID=0x%08x, pmAutoLoadID=0x%08x, usbStorage
+020a7280: ### PMCTRL_GetWiFiApInfoList() test result=%d: wifiApInfoList.apInfoNum=%d
+020a72cc:  wifiConfig.encryption (DISABLE=0,WEP=1,AES=2,TKIP=3,UNKNOWN=4)
+020a7344: Z_PMCTRL_SetWiFiConfig
+020a735b: Z_PMCTRL_CompleteWiFiConfig
+020a7377: Z_PMCTRL_GetWiFiStatus
+020a738e: Z_PMCTRL_GetDetectWiFi
+020a73a5: Z_PMCTRL_WiFiSettingCmp
+020a73d9: Z_PMCTRL_ScanWiFiAccessPoint
+020a73f6: Z_PMCTRL_NotifyWiFiScanComplete
+020a7474:  [E] [PMCTRL]:%-18s(%6d): wifiEnableflag=%d retCode.apiResult=%d
+020a74b8:  [E] [PMCTRL]:%-18s(%6d): medWiFiStatus.wifiConfig.networkType=%d
+020a77d9: Z_PMCTRL_SetWiFiPolling
+020ad3c0:  [E] SYSSTATE_ReadStatus(SYSSTATE_STATUS_TYPE_SLOG_CAMSET) error : result=%d
+020ade87: GetStrStaVidDualLinkFormat
+020ae378:  [E] SYSSTATE_ReadStatus(SYSSTATE_STATUS_TYPE_USER_LUT_NAME, &status); result = %d
+020ae7c0:  [E] SYSSTATE_WriteStatus(SYSSTATE_STATUS_WIFI_APINFO):result=%d
+020b77f0:  8: VACTRL_testGetDualLinkOutput  <set> <mode> <color> <gamma> <sq> <imageSize> <frameRate> 
+020b84ea: SYSSTATE_CheckDualLinkOutput
+020b8507: SYSSTATE_CheckLutDataOnSxS
+020b8522: SYSSTATE_LutStore
+020b8534: SYSSTATE_LutRecall
+020b8547: SYSSTATE_UpdateUserLutName
+020b8562: SYSSTATE_InitLutData
+020b8624: SYSSTATE_GetSlogCamsetStatus
+020b8641: SYSSTATE_IsSlogAllow
+020b8656: SYSSTATE_ExecSlogCameraSetting
+020b870a: ReadLutFile
+020b8716: LutErrProcAndCloseFile
+020b872d: ReadLutFileStringName
+020b8743: GetLutMetaInformation
+020b879a: WriteLutFile
+020b9b20:  [E] DB_WriteSettingNoEvent(DB_TYPE_LUT_SETTING) error result=%d
+020b9dfc:  [E] SYSSTATE_WriteStatus(SYSSTATE_STATUS_TYPE_USER_LUT_NAME) error : %d
+020b9e48:  [E] [%s:%d]Lut Data is over 1023 : lutTmpData[lutDataPosition] = %d
+020bb5b4: CBK-RGB01
+020bb5c3: VCBK-3DL01
+020bb657: SetRecallLutData
+020bc570:  [E] DBLIB_WriteNoEvent(dblib_duallinkout) error : %d, Line : %d
+020bc7c8:  [E] SYSSTATE_WriteStatus(SYSSTATE_STATUS_WIFI_ADAPTER):result=%d
+020bcdac:  [E] SYSSTATE_WriteStatus(SYSSTATE_STATUS_TYPE_OPTION_MENU):result=%d
+020bd4dc:  [E] SYSSTATE_ReadStatus(SYSSTATE_STATUS_TYPE_WIFI_ENCRYPTION):retCode=%d
+020bd528:  [E] SYSSTATE_ReadStatus(SYSSTATE_STATUS_TYPE_WIFI_INPUT_SELECT):retCode=%d
+020bd7e4:  [E] DB_WriteSettingNoEvent(DB_TYPE_WIFI_SETTING) error result=%d
+020bd828:  [E] DB_DelayFlushSetting(DB_TYPE_WIFI_SETTING) error result=%d
+020bd86c:  [E] SYSSTATE_WriteStatus(SYSSTATE_STATUS_WIFI_APINFO):result=%d
+020bd8b0:  [E] SYSSTATE_ReadStatus(SYSSTATE_STATUS_WIFI_ADAPTER):result=%d
+020bda88:  [E] DB_WriteSettingNoEvent(DB_TYPE_LUT_SETTING) error result=%d
+020be780: MonitoringLUT CineAltaCvp
+020bf4a0:  [E] SYSSTATE_WriteStatus(SYSSTATE_STATUS_TYPE_OPTION_MENU):result=%d
+020c0cfc: setDualLinkSetting
+020c0d0f: getDualLinkOutput
+020c0d21: setDualLinkOutput
+020c67ee: _SPC_GetInfoWifissid
+020c6803: _SPC_GetInfoWifikey
+020c85cb: _SPC_CheckRangeDuallinkoutsel
+020c85e9: _SPC_CheckRangeSloglutsel
+020c8603: _SPC_CheckRangeEilutselect
+020c870c: _SPC_CheckRangeWifissid
+020c8724: _SPC_CheckRangeWifinettype
+020c873f: _SPC_CheckRangeWifich
+020c8755: _SPC_CheckRangeWifiauth
+020c876d: _SPC_CheckRangeWifiencrypt
+020c8788: _SPC_CheckRangeWifiwepkeyindex
+020c87a7: _SPC_CheckRangeWifiinputsel
+020cf428:  [E] UserInput change7SMlutiMatrix [invalid argument!] inData->param.p700.pos : %d
+020dde89: [disp](0:disp+syslog/1:disp only)        : RECCTRL StoreLog
+020ddfc7: syslogflash
+020de533:                                          : Display Compile Option
+020debb2: syslogwr
+020df104: ` type, 99:help message ) : Change Dual-Link Out Select
+020df1e1: syslogreset
+020dfc39: <kind>(0:CA 1:CVFX)               : Option Device Revision Test
+020dfc79: <kind>(0:CA 1:CVFX)               : Option Version Test
+020e1878: duallinkout
+020e1e79: syslog
+020e1fe8: syslogclr
+020e4606: GET_WIFI_CONF
+020e4614: CMP_SET_WIFI_CONF
+020e4651: DETECT_WIFI
+020e465d: T_OUT_GET_WIFI
+020e4679: CMP_WIFI_SCAN
+020e4687: T_OUT_INT_WIFI_CB2CR
+020e46c1: WIFI_POLLING_SET
+020e46e0: GET_WIFI_AP_LIST
+020e4735:  > 3G YPbPr422 & S-Log 
+020e474d:  > 1.5G YPbPr422 & S-Log 
+020e4767:  > 3G RGB444 & S-Log 
+020e477d:  > 1.5G RGB444 & S-Log 
+020e47a6:  > 3G YPbPr422 & Video 
+020e47d8:  > 3G RGB444 & Video 
+020e47ee:  > 1.5G RGB444 & Video 
+020e4d78: /SONY/PRO/CAMERA/HD_CAM/00000001.lut
+020e4d9d: /SONY/PRO/CAMERA/HD_CAM/00000002.lut
+020e4dc2: /SONY/PRO/CAMERA/HD_CAM/00000003.lut
+020e4de7: /SONY/PRO/CAMERA/HD_CAM/00000004.lut
+020e4e0c: /SONY/PRO/CAMERA/HD_CAM/00000005.lut
+020e5607: BLACK GAMMA RGB RANGE(REL)
+020e617f: BLACK GAMMA RGB RANGE(ABS)
+020e7095: Assign LUT On/Off
+020e84d9: SYSLOG
+020e84e0: SYSLOG SEM
+020e84eb: SYSLOG MBX
+020e9494: #?UserLut_Name:
